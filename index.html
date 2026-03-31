@@ -1,0 +1,141 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>TikTok Hack Tool</title><script src="https://cdn.tailwindcss.com"></script><style>@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@700&family=Rajdhani:wght@700&display=swap');
+body{background:#000;color:#fff;font-family:'Rajdhani',sans-serif;height:100dvh;overflow:hidden;margin:0;-webkit-user-select:none;user-select:none;display:flex;flex-direction:column}
+.m-a{flex:1;border:3px solid #38bdf8;background:#0f172a;margin:12px;border-radius:24px;display:flex;flex-direction:column;position:relative;overflow:hidden;box-shadow:0 0 20px rgba(56,189,248,0.2)}
+.t-h{animation:rgbB 5s linear infinite}@keyframes rgbB{0%{border-color:#f00;box-shadow:0 0 15px #f00}50%{border-color:#38bdf8;box-shadow:0 0 15px #38bdf8}100%{border-color:#f00;box-shadow:0 0 15px #f00}}
+.n-i{background:rgba(0,0,0,.8)!important;border:2px solid #38bdf8!important;color:#fff!important;padding:16px;border-radius:12px;width:100%;font-weight:700;outline:0;font-size:14px}
+.n-b{background:linear-gradient(90deg,#38bdf8,#c084fc);color:#000;font-weight:900;text-transform:uppercase;padding:18px;border-radius:12px;border:none;width:100%;cursor:pointer;font-size:16px;box-shadow:0 4px 15px rgba(0,0,0,0.4)}
+.t-g{background:#000;border:2px solid #1e293b;border-radius:16px;margin:0;padding:20px;flex-grow:1;overflow-y:auto;font-family:'Fira Code',monospace;font-size:11px;color:#38bdf8;position:relative;box-shadow:inset 0 0 30px rgba(56,189,248,0.1)}
+.t-g::before{content:"";position:absolute;top:0;left:0;width:100%;height:2px;background:rgba(56,189,248,0.5);animation:scan 3s linear infinite;z-index:10}
+@keyframes scan{0%{top:0}100%{top:100%}}
+.line-div{border-left:2px solid #38bdf8;padding-left:10px;margin-bottom:8px;animation:fadein 0.5s ease-in}@keyframes fadein{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:translateX(0)}}
+#vP{position:absolute;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.96);display:none;align-items:center;justify-content:center;z-index:1000;backdrop-filter:blur(12px)}
+.p-b{width:90%;background:#020617;border:3px solid #facc15;padding:30px;border-radius:25px;text-align:center}
+#ldr{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.9);display:none;flex-direction:column;align-items:center;justify-content:center;z-index:5000}
+.spin{width:60px;height:60px;border:6px solid #38bdf8;border-top-color:transparent;border-radius:50%;animation:s .8s linear infinite}@keyframes s{to{transform:rotate(360deg)}}
+.patti{background:#000;border-top:2px solid #38bdf8;padding:12px 0;font-size:14px;font-weight:900;overflow:hidden;color:#38bdf8}
+@keyframes mq{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}}
+.a-p{display:inline-block;white-space:nowrap;animation:mq 15s linear infinite}.hidden{display:none!important}</style></head>
+<body onload="_0xInit()" oncontextmenu="return false">
+
+    <div id="ldr"><div class="spin"></div><div id="ldt" class="mt-4 font-black text-sky-400 italic uppercase"></div></div>
+
+    <div id="aB" class="m-a">
+        <div class="p-5 border-b border-slate-800 flex justify-between items-center bg-black/40">
+            <div><h1 id="h1" class="text-xl font-black italic text-sky-400 leading-tight uppercase"></h1><p id="h2" class="text-[9px] text-slate-500 font-bold tracking-widest uppercase"></p></div>
+            <div id="st" class="text-[9px] text-red-500 font-black border border-red-500/30 px-2 py-1 rounded"></div>
+        </div>
+
+        <div class="px-6 pt-4 flex justify-between text-[10px] font-bold font-mono">
+            <div class="text-sky-400/60">PING: <span id="ping">--</span>ms</div>
+            <div class="text-purple-400/60">B-RATE: <span id="brate">--</span>kb/s</div>
+            <div class="text-green-400/60">SEC-TUNNEL: <span class="animate-pulse">Active</span></div>
+        </div>
+
+        <div id="aP" class="flex flex-col flex-1 p-6 space-y-6 justify-center">
+            <div class="bg-yellow-500/10 border-l-4 border-yellow-500 p-3 rounded-r-lg">
+                <p id="warn" class="text-yellow-500 font-black text-[10px] uppercase italic tracking-tighter"></p>
+            </div>
+            <div class="space-y-4">
+                <input type="text" id="iI" placeholder="GATEWAY_IP_NODE" class="n-i">
+                <textarea id="kI" class="n-i h-28 text-[10px]" placeholder="RSA_MASTER_KEY_ENTRY"></textarea>
+            </div>
+            <button id="b1" onclick="_0x9x(1)" class="n-b"></button>
+        </div>
+
+        <div id="hP" class="flex flex-col flex-1 p-6 space-y-4 hidden">
+            <input type="text" id="tg" placeholder="@Target_Username" class="n-i !border-purple-500">
+            <div id="tm" class="t-g">
+                <div id="wait" class="text-[10px] uppercase text-slate-500 mb-4 animate-pulse"></div>
+            </div>
+            <button id="b2" onclick="_0x9x(2)" class="n-b"></button>
+        </div>
+
+        <div id="vP"><div class="p-b"><h2 id="v1" class="text-yellow-400 text-2xl font-black mb-1 italic uppercase"></h2><div class="bg-zinc-900 p-4 rounded-xl mb-6 border border-yellow-500/30 text-[11px]"><p id="v2" class="text-sky-400 font-black text-lg uppercase"></p><p class="text-green-500 font-black text-xl">WA: 03221287976</p></div><input type="text" id="vK" placeholder="AUTH_KEY" class="n-i !border-yellow-500 mb-6 text-center"><button id="b3" onclick="_0x9x(3)" class="n-b !bg-yellow-500 !text-black"></button></div></div>
+
+        <div class="patti"><div id="foot" class="a-p uppercase"></div></div>
+    </div>
+
+    <script>
+        const _0xS = (a) => String.fromCharCode(...a);
+        const _0xData = {
+            k: [0x63,0x39,0x75,0x7a,0x61,0x69,0x72,0x5f,0x65,0x68,0x51,0x52,0x67,0x6e,0x48,0x65,0x6f,0x48,0x65,0x4e,0x52,0x4f,0x65,0x62,0x32,0x37,0x42,0x73,0x6b],
+            e: [0x45,0x52,0x52,0x4f,0x52,0x3a,0x20,0x59,0x4f,0x55,0x52,0x20,0x44,0x45,0x56,0x49,0x43,0x45,0x20,0x49,0x53,0x20,0x4e,0x4f,0x54,0x20,0x52,0x4f,0x4f,0x54,0x45,0x44],
+            h1: [0x43,0x39,0x20,0x55,0x5a,0x41,0x49,0x52,0x20,0x54,0x49,0x4b,0x54,0x4f,0x4b,0x5f,0x48,0x41,0x43,0x4b],
+            h2: [0x4d,0x61,0x64,0x65,0x20,0x42,0x79,0x20,0x43,0x39,0x20,0x55,0x5a,0x41,0x49,0x52,0x20,0x2764,0xfe0f,0x20,0x50,0x4b,0x20,0x2f,0x2f,0x20,0x40,0x63,0x39,0x75,0x7a,0x61,0x69,0x72],
+            st: [0x44,0x49,0x53,0x43,0x4f,0x4e,0x4e,0x45,0x43,0x54,0x45,0x44],
+            wn: [0x26a0,0xfe0f,0x20,0x57,0x41,0x52,0x4e,0x49,0x4e,0x47,0x3a,0x20,0x54,0x68,0x69,0x73,0x20,0x74,0x65,0x72,0x6d,0x69,0x6e,0x61,0x6c,0x20,0x69,0x73,0x20,0x66,0x6f,0x72,0x20,0x61,0x75,0x74,0x68,0x6f,0x72,0x69,0x7a,0x65,0x64,0x20,0x74,0x65,0x73,0x74,0x69,0x6e,0x67,0x20,0x6f,0x6e,0x6c,0x79,0x2e],
+            b1: [0x4c,0x69,0x6e,0x6b,0x20,0x74,0x6f,0x20,0x4e,0x6f,0x64,0x65],
+            b2: [0x45,0x78,0x65,0x63,0x75,0x74,0x65,0x20,0x50,0x61,0x79,0x6c,0x6f,0x61,0x64],
+            b3: [0x53,0x68,0x6f,0x77,0x20,0x44,0x61,0x74,0x61],
+            ft: [0x4e,0x6f,0x74,0x65,0x20,0x26a0,0xfe0f,0x20,0x54,0x68,0x69,0x73,0x20,0x54,0x6f,0x6f,0x6c,0x20,0x49,0x73,0x20,0x4d,0x61,0x64,0x65,0x20,0x42,0x79,0x20,0x43,0x39,0x20,0x55,0x5a,0x41,0x49,0x52,0x20,0x2f,0x2f,0x20,0x57,0x41,0x3a,0x20,0x30,0x33,0x32,0x32,0x31,0x32,0x38,0x37,0x39,0x37,0x36],
+            wt: [0x53,0x63,0x61,0x6e,0x6e,0x69,0x6e,0x67,0x20,0x50,0x6f,0x72,0x74,0x20,0x34,0x34,0x33,0x2e,0x2e,0x2e,0x20,0x41,0x77,0x61,0x69,0x74,0x69,0x6e,0x67,0x20,0x53,0x69,0x67,0x6e,0x61,0x6c,0x2e,0x2e,0x2e]
+        };
+
+        function _0xInit() {
+            document.getElementById('ldt').innerText = _0xS([0x53,0x79,0x6e,0x63,0x69,0x6e,0x67,0x20,0x4e,0x6f,0x64,0x65,0x2e,0x2e,0x2e]);
+            document.getElementById('h1').innerText = _0xS(_0xData.h1);
+            document.getElementById('h2').innerText = _0xS(_0xData.h2);
+            document.getElementById('st').innerText = _0xS(_0xData.st);
+            document.getElementById('warn').innerText = _0xS(_0xData.wn);
+            document.getElementById('b1').innerText = _0xS(_0xData.b1);
+            document.getElementById('b2').innerText = _0xS(_0xData.b2);
+            document.getElementById('b3').innerText = _0xS(_0xData.b3);
+            document.getElementById('wait').innerText = _0xS(_0xData.wt);
+            document.getElementById('v1').innerText = _0xS([0x50,0x61,0x63,0x6b,0x65,0x74,0x20,0x44,0x65,0x63,0x72,0x79,0x70,0x74,0x65,0x64]);
+            document.getElementById('v2').innerText = _0xS([0x56,0x49,0x50,0x20,0x4b,0x65,0x79,0x20,0x52,0x65,0x71,0x75,0x69,0x72,0x65,0x64]);
+            document.getElementById('foot').innerText = _0xS(_0xData.ft);
+        }
+
+        setInterval(() => {
+            document.getElementById('ping').innerText = Math.floor(Math.random() * (120 - 45) + 45);
+            document.getElementById('brate').innerText = (Math.random() * (4.5 - 1.2) + 1.2).toFixed(2);
+        }, 2000);
+
+        function _0x9x(s) {
+            if(s === 1 && !document.getElementById('iI').value) return;
+            document.getElementById('ldr').style.display = 'flex';
+            setTimeout(() => {
+                document.getElementById('ldr').style.display = 'none';
+                if(s === 1) {
+                    document.getElementById('aB').classList.add('t-h');
+                    document.getElementById('aP').classList.add('hidden');
+                    document.getElementById('hP').classList.remove('hidden');
+                    document.getElementById('st').innerText = "ONLINE: 104.22.4.11";
+                    document.getElementById('st').className = "text-[8px] text-green-400 font-black animate-pulse border border-green-500/30 px-2 py-1 rounded";
+                }
+                if(s === 2) _0xStrike();
+                if(s === 3) {
+                    const v = document.getElementById('vK').value;
+                    if(v === _0xS(_0xData.k)) {
+                        document.getElementById('vP').style.display = 'none';
+                        document.getElementById('tm').innerHTML += `<div class="mt-4 border-t border-red-800 pt-4 text-red-500 font-black text-lg uppercase text-center animate-pulse">${_0xS(_0xData.e)}</div>`;
+                        document.getElementById('tm').scrollTop = document.getElementById('tm').scrollHeight;
+                    } else { document.getElementById('vK').style.borderColor = "#f00"; }
+                }
+            }, 1800);
+        }
+
+        function _0xStrike() {
+            if(!document.getElementById('tg').value) return;
+            document.getElementById('sB').disabled = true;
+            const log = document.getElementById('tm');
+            const _0xM = [
+                [0x49,0x6e,0x69,0x74,0x69,0x61,0x74,0x69,0x6e,0x67,0x20,0x48,0x61,0x6e,0x64,0x73,0x68,0x61,0x6b,0x65,0x2e,0x2e],
+                [0x42,0x79,0x70,0x61,0x73,0x73,0x69,0x6e,0x67,0x20,0x54,0x69,0x6b,0x54,0x6f,0x6b,0x20,0x53,0x53,0x4c,0x2e,0x2e],
+                [0x44,0x65,0x63,0x72,0x79,0x70,0x74,0x69,0x6e,0x67,0x20,0x55,0x73,0x65,0x72,0x20,0x44,0x61,0x74,0x61,0x2e,0x2e],
+                [0x50,0x61,0x63,0x6b,0x65,0x74,0x20,0x43,0x61,0x70,0x74,0x75,0x72,0x65,0x64,0x20,0x53,0x75,0x63,0x63,0x65,0x73,0x73,0x2e]
+            ];
+            let i = 0;
+            const r = setInterval(() => {
+                if(i < _0xM.length) {
+                    log.innerHTML += `<div class="line-div"><span class="text-purple-500">>>></span> ${_0xS(_0xM[i])}</div>`;
+                    log.scrollTop = log.scrollHeight;
+                    i++;
+                } else {
+                    clearInterval(r);
+                    setTimeout(() => { document.getElementById('vP').style.display = 'flex'; }, 1000);
+                }
+            }, 2500);
+        }
+    </script>
+</body></html>
